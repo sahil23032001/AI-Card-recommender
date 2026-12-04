@@ -15,6 +15,7 @@
         }
 
         :root {
+            color-scheme: dark;
             --bg-primary: #0a0a0f;
             --bg-secondary: #13131a;
             --glass-bg: rgba(25, 25, 35, 0.6);
@@ -188,6 +189,11 @@
             background-repeat: no-repeat;
             background-position: right 0.75rem center;
             padding-right: 2rem;
+        }
+
+        select option {
+            background-color: var(--bg-secondary);
+            color: var(--text-primary);
         }
 
         .form-hint {
